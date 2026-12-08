@@ -1110,3 +1110,10 @@ io.github.t4t5.Owly.acquire auth_admin:auth_admin:yes
 org.kde.kcontrol.kcmplasmalogin.reset no:no:auth_admin
 org.kde.kcontrol.kcmplasmalogin.save no:no:auth_admin
 org.kde.kcontrol.kcmplasmalogin.sync no:no:auth_admin
+
+# mddm Wayland display manager (fork of sddm) (bsc#1292358)
+org.moderndesktop.mddm.switch-to-greeter no:no:yes
+org.moderndesktop.mddm-config.save auth_admin:auth_admin:auth_admin_keep
+org.moderndesktop.mddm-config.reset auth_admin:auth_admin:auth_admin_keep
+org.kde.kcontrol.kcmmddm.reset auth_admin:auth_admin:auth_admin_keep
+org.kde.kcontrol.kcmmddm.save auth_admin:auth_admin:auth_admin_keep
