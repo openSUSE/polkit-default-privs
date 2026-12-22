@@ -639,6 +639,8 @@ org.freedesktop.realmd.discover-realm                           no:yes:yes
 org.freedesktop.import1.import                                  auth_admin:auth_admin:auth_admin_keep
 org.freedesktop.import1.export                                  auth_admin:auth_admin:auth_admin_keep
 org.freedesktop.import1.pull                                    auth_admin:auth_admin:auth_admin_keep
+# incremental addition in v262.3 (bsc#1297136)
+org.freedesktop.import1.pull-custom-root                        auth_admin:auth_admin:auth_admin
 
 # brltty (bsc#967436)
 org.a11y.brlapi.write-display                                   no:no:yes
